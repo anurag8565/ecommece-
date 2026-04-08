@@ -1,0 +1,5 @@
+{
+  "name": "FreshBasket - Hyperlocal Grocery Platform",
+  "description": "A premium, production-ready eCommerce platform for fresh vegetables and fruits with real-time tracking, AI recommendations, and secure payments.",
+  "requestFramePermissions": ["geolocation"]
+}
